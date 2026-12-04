@@ -1,0 +1,1 @@
+{"errors":[{"message":"No category found with category_id zzzzz","locations":[{"line":2,"column":3}],"extensions":{"classification":"DataFetchingException"}}],"data":{}}
